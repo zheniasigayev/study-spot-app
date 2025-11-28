@@ -1,0 +1,55 @@
+# Dependencies
+frontend/node_modules/
+
+# Expo
+frontend/.expo/
+frontend/.vscode/
+frontend/dist/
+frontend/web-build/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+
+# Expo EAS
+frontend/.easignore
+
+# Metro
+frontend/.metro-health-check*
+
+# Debug logs
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# TypeScript
+frontend/*.tsbuildinfo
+
+# macOS
+.DS_Store
+*.pem
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+frontend/.env
+frontend/.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing
+frontend/coverage/
+
+# PocketBase (KEEP pb_data for demo - do NOT ignore)
+# backend/pb_data/  <-- Commented out intentionally
+
+# Misc
+*.log
+.cache/
